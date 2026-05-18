@@ -1,0 +1,80 @@
+{
+  "name": "npm-lib-vite-template",
+  "type": "module",
+  "version": "0.0.0",
+  "author": {
+    "name": "author",
+    "email": "xxxx@qq.com"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/mengxianghan/npm-lib-vite-template#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mengxianghan/npm-lib-vite-template.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mengxianghan/npm-lib-vite-template/issues"
+  },
+  "keywords": [
+    "npm",
+    "vite",
+    "lib",
+    "template"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json",
+    "./*": "./*"
+  },
+  "main": "dist/index.cjs",
+  "module": "dist/index.mjs",
+  "browser": "dist/index.global.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "README.md",
+    "dist",
+    "package.json"
+  ],
+  "engines": {
+    "node": ">=20",
+    "npm": ">=10",
+    "pnpm": ">=10"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "prepare": "husky"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org"
+  },
+  "dependencies": {
+    "pagedjs": "^0.4.3"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "^9.0.0",
+    "@commitlint/cli": "^20.1.0",
+    "@commitlint/config-conventional": "^20.0.0",
+    "@microsoft/api-extractor": "^7.58.7",
+    "@types/node": "^25.8.0",
+    "eslint": "^10.4.0",
+    "eslint-plugin-format": "^2.0.1",
+    "husky": "^9.1.7",
+    "jiti": "^2.7.0",
+    "lint-staged": "^17.0.5",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.12",
+    "vite-plugin-dts": "^5.0.0",
+    "vitest": "^4.1.6"
+  },
+  "lint-staged": {
+    "src/**/*.ts": [
+      "eslint"
+    ]
+  }
+}
