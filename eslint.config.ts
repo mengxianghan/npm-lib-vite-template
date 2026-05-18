@@ -8,8 +8,8 @@ export default antfu(
       markdown: true,
       prettierOptions: {
         singleQuote: true,
-        tabWidth: 2
-      }
+        tabWidth: 2,
+      },
     },
     typescript: true,
   },
